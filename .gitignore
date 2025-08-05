@@ -1,0 +1,20 @@
+# Foundry
+out/
+cache/
+
+# Dependencies
+lib/
+
+# Environment variables
+.env
+
+# IDEs and editors
+.idea/
+.vscode/
+
+# OS artifacts
+.DS_Store
+
+# Bytecode and artifacts
+*.dbg.json
+*.t.sol
